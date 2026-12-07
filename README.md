@@ -47,4 +47,4 @@ World Happiness Report 2025, Wellbeing Research Centre, University of Oxford.
 
 ## AI Use
 
-Generative AI was used to assist with understanding the project requirements, planning the statistical analysis, drafting explanatory text, and developing the initial Python code. The analysis was reviewed and executed by the student.
+Generative AI was used as a support tool to clarify the project requirements, organize the analysis, and assist with the initial Python workflow.
